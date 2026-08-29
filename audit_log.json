@@ -1,0 +1,10 @@
+[
+  {
+    "timestamp": "2026-08-29T09:32:12.384958Z",
+    "agent_id": "churn-risk-agent",
+    "action": "increase_credit_limit",
+    "confidence": 0.96,
+    "reviewer_id": "reviewer-01",
+    "decision": "approve"
+  }
+]
